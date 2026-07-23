@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wellnessz.fitwithexpert",
+      "sha256_cert_fingerprints": [
+        "43:A6:C3:E4:BA:F5:43:13:77:2C:4F:A5:74:B7:D2:34:09:C0:89:88:47:8C:1A:ED:B6:F9:A4:36:B8:54:F3:6D"
+      ]
+    }
+  }
+]
